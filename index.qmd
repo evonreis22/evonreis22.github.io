@@ -5,7 +5,7 @@ subtitle: "Data Scientist"
 image: profile.jpg   #put jpeg in math241 folder and replace this with the name
 image-alt: "Photo of a door partially open revealing a green landscape"
 about: # https://quarto.org/docs/websites/website-about.html
-  template: tresles
+  template: jolla
   links:
     - icon: github
       text: Github
